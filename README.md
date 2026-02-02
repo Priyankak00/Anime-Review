@@ -2,5 +2,7 @@
 Created and interactive dashboard based on anime dataset on power bi
 
 
-Uploading Screen Recording 2025-12-18 020738.mp4…
+
+
+https://github.com/user-attachments/assets/f64e3900-9e00-4788-952e-db5e396177f4
 
